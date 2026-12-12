@@ -1,0 +1,6 @@
+
+{
+  "name": "Retro Arcade Command Center",
+  "description": "A 1980s-inspired retro arcade dashboard with functional versions of Pac-Man, Space Invaders, and Tetris, featuring neon aesthetics, ASCII art, and a token-based system.",
+  "requestFramePermissions": []
+}
